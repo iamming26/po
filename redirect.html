@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="id" data-bs-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Login - PT Graha Bumi Hijau</title>
+
+  <!-- Bootstrap 5 -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Font Awesome -->
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet">
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <div class="container py-4">
+    <h5 class="text-success fw-semibold mb-4"><i class="fas fa-users-cog me-2"></i>Pilih Peran Anda</h5>
+
+    <div class="row g-3">
+        <div class="col-md-3">
+            <a href="admin/dashboard.html">
+                <div class="card role-card text-center border-success" data-role="Administrator">
+                    <div class="card-body">
+                    <i class="fas fa-user-shield fa-2x text-success mb-3"></i>
+                    <h6 class="fw-semibold">Administrator</h6>
+                    <small class="text-muted">Mengelola semua fitur dan pengguna.</small>
+                    </div>
+                </div>
+            </a>
+        </div>
+        <div class="col-md-3">
+            <a href="supply_chain/dashboard.html">
+                <div class="card role-card text-center border-primary" data-role="Supply Chain">
+                    <div class="card-body">
+                    <i class="fas fa-network-wired fa-2x text-primary mb-3"></i>
+                    <h6 class="fw-semibold">Supply Chain</h6>
+                    <small class="text-muted">Mengelola alur dan permintaan barang.</small>
+                    </div>
+                </div>
+            </a>
+        </div>
+        <div class="col-md-3">
+            <a href="logistics/dashboard.html">
+                <div class="card role-card text-center border-warning" data-role="Logistic">
+                    <div class="card-body">
+                    <i class="fas fa-truck-loading fa-2x text-warning mb-3"></i>
+                    <h6 class="fw-semibold">Logistic</h6>
+                    <small class="text-muted">Pengiriman, penerimaan, dan distribusi.</small>
+                    </div>
+                </div>
+            </a>
+        </div>
+        <div class="col-md-3">
+            <a href="sales/dashboard.html">
+                <div class="card role-card text-center border-info" data-role="Sales">
+                    <div class="card-body">
+                    <i class="fas fa-user-tag fa-2x text-info mb-3"></i>
+                    <h6 class="fw-semibold">Sales</h6>
+                    <small class="text-muted">Menangani penjualan dan pelanggan.</small>
+                    </div>
+                </div>
+            </a>
+        </div>
+    </div>
+
+    <input type="hidden" name="selectedRole" id="selectedRole">
+    </div>
+
+
+  <!-- Bootstrap Bundle -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
